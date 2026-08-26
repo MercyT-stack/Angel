@@ -1,0 +1,4 @@
+-- Baseline migration for the Angel production Supabase project.
+-- The schema was applied to project sbtctwasevvtxucnwswi on 2026-08-26.
+-- Canonical schema definition: /supabase/schema.sql
+-- Keep this migration version aligned with the remote migration history.
